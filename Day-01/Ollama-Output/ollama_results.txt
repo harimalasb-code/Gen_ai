@@ -1,0 +1,122 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261207020915
+Username: LAPTOP-FPEIDMAT\Harimala
+RunAs User: LAPTOP-FPEIDMAT\Harimala
+Configuration Name: 
+Machine: LAPTOP-FPEIDMAT (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 12188
+PSVersion: 5.1.26100.6725
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.6725
+BuildVersion: 10.0.26100.6725
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\Day-01\Ollama-Output\ollama_results.txt
+PS C:\AI-Core> ollama --version
+
+PS C:\AI-Core> C:\AI-Core\Day-01\Ollama-Output\screenshots
+C:\AI-Core\Day-01\Ollama-Output\screenshots : The term 'C:\AI-Core\Day-01\Ollama-Output\screenshots' is not recognized 
+as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was 
+included, verify that the path is correct and try again.
+At line:1 char:1
++ C:\AI-Core\Day-01\Ollama-Output\screenshots
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\AI-Core\Day-...put\screenshots:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+C:\AI-Core\Day-01\Ollama-Output\screenshots : The term
+'C:\AI-Core\Day-01\Ollama-Output\screenshots' is not recognized as the
+name of a cmdlet, function, script file, or operable program. Check the
+spelling of the name, or if a path was included, verify that the path is
+correct and try again.
+At line:1 char:1
++ C:\AI-Core\Day-01\Ollama-Output\screenshots
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\AI-Core\Day-...put\scree
+   nshots:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\AI-Core> cd C:\AI-Core
+PS C:\AI-Core> New-Item -ItemType Directory -Force -Path ".\Day-01\Ollama-Output\screenshots"
+
+
+    Directory: C:\AI-Core\Day-01\Ollama-Output
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        07-12-2026     02:08                screenshots
+
+
+PS C:\AI-Core> Test-Path ".\Day-01\Ollama-Output\screenshots"
+True
+PS C:\AI-Core> explorer.exe ".\Day-01\Ollama-Output\screenshots"
+PS C:\AI-Core> cd C:\AI-Core
+PS C:\AI-Core> New-Item -ItemType Directory -Force -Path ".\Day-01\Ollama-Output\screenshots"
+
+
+    Directory: C:\AI-Core\Day-01\Ollama-Output
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        07-12-2026     02:08                screenshots
+
+
+PS C:\AI-Core> Test-Path ".\Day-01\Ollama-Output\screenshots"
+True
+PS C:\AI-Core> Invoke-RestMethod -Uri "http://localhost:11434"
+Ollama is running
+PS C:\AI-Core> Invoke-RestMethod -Uri "http://localhost:11434"
+Ollama is running
+PS C:\AI-Core> Explain Artificial Intelligence in simple words.
+Explain : The term 'Explain' is not recognized as the name of a cmdlet, function, script file, or operable program. 
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ Explain Artificial Intelligence in simple words.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Explain:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+Explain : The term 'Explain' is not recognized as the name of a cmdlet,
+function, script file, or operable program. Check the spelling of the
+name, or if a path was included, verify that the path is correct and try
+again.
+At line:1 char:1
++ Explain Artificial Intelligence in simple words.
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Explain:String) [], Command
+   NotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+PS C:\AI-Core> ollama run llama3.2
+
+PS C:\AI-Core> cd C:\AI-Core
+PS C:\AI-Core> Get-ChildItem .\Day-01\Ollama-Output -Recurse
+
+
+    Directory: C:\AI-Core\Day-01\Ollama-Output
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        07-12-2026     02:18                screenshots
+-a----        07-12-2026     02:10           2474 ollama_results.txt
+
+
+    Directory: C:\AI-Core\Day-01\Ollama-Output\screenshots
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        07-12-2026     02:18         102093 ollama_chat.png
+
+
+PS C:\AI-Core> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261207022012
+**********************
